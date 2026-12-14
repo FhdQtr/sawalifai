@@ -1,0 +1,23 @@
+{
+"updated": "2026-12-14",
+"news": [
+{"id": "n-2026-12-13-survey", "date": "2026-12-13", "cat": "claude", "title": "نص مليون مستخدم قالوا لكلود شنو يبون", "text": "أنثروبيك سألت ٤٩٠ ألف مستخدم لكلود في ١٨٠ دولة، وأكثر طلب كان ذكاء اصطناعي أأمن (٣٢٪) وبعده تسهيل الوصول له (٢٧٪). وأغلبهم قالوا إنه فادهم في حياتهم.", "source": "TechCrunch", "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"},
+{"id": "n-2026-12-11-gpt63", "date": "2026-12-11", "cat": "chatgpt", "title": "نموذج GPT-6.3 Astra وصل شات جي بي تي", "text": "أوبن إيه آي بدت تنزّل نموذجها الجديد في شات جي بي تي، وتقول إنه أحسن في البرمجة والتصميم والتحليل.", "source": "OpenAI، ملاحظات إصدار شات جي بي تي", "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"},
+{"id": "n-2026-12-10-duet", "date": "2026-12-10", "cat": "claude", "title": "كلود دويت صار متاح بدون قائمة انتظار", "text": "وكيل الشغل من أنثروبيك طلع من مرحلة التجربة، وصار فيه تبويب للمهام، وتقدر تبدأ منه مشاريع كلود وجلسات كلود كود.", "source": "SiliconANGLE", "url": "https://siliconangle.com/2026/12/10/anthropics-claude-duet-ai-agent-for-work-leaves-research-preview-and-drops-its-waitlist/"},
+{"id": "n-2026-12-08-nb3", "date": "2026-12-08", "cat": "images", "title": "قوقل نزّلت نانو بنانا ٣ للصور", "text": "تعدّل شي واحد في الصورة وتخلي الباقي مثل ما هو، وتطلع صور بخلفية شفافة. موجود في تطبيق جيميناي.", "source": "مدونة قوقل", "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"}
+],
+"reels": [
+{"id": "Dg5DuJ1IsD5", "sec": "content", "date": "2026-12-13", "title": "المهارات، الجزء الثاني: العملي", "img": "img/r_Dg5DuJ1IsD5.jpg"},
+{"id": "Dg2dxh_I5up", "sec": "content", "date": "2026-12-12", "title": "مهارات كلود: شنو هي؟", "img": "img/r_Dg2dxh_I5up.jpg"},
+{"id": "Dgzp4h7IF21", "sec": "work", "date": "2026-12-11", "title": "اربط إيميلك بالذكاء الاصطناعي", "img": "img/r_Dgzp4h7IF21.jpg"},
+{"id": "DgvFGk0PYKP", "sec": "study", "date": "2026-12-09", "title": "يبا، ما فهمت الدرس!", "img": "img/r_DgvFGk0PYKP.jpg"},
+{"id": "DgsVeaTgfeO", "sec": "start", "date": "2026-12-08", "title": "دليل كلود ٢: الأقسام", "img": "img/r_DgsVeaTgfeO.jpg"},
+{"id": "Dgp0XUYgw2l", "sec": "start", "date": "2026-12-07", "title": "دليل كلود ١: البداية", "img": "img/r_Dgp0XUYgw2l.jpg"},
+{"id": "DgnWVPbBysm", "sec": "life", "date": "2026-12-06", "title": "ليش تحس جوالك قديم؟", "img": "img/r_DgnWVPbBysm.jpg"},
+{"id": "DgkxSuBB25g", "sec": "life", "date": "2026-12-05", "title": "٣ استخدامات، وبرنامج القطّية", "img": "img/r_DgkxSuBB25g.jpg"},
+{"id": "DgiNEBag-C0", "sec": "start", "date": "2026-12-04", "title": "ليش يعطيك جواب عادي؟", "img": "img/r_DgiNEBag-C0.jpg"},
+{"id": "DgfoUkCMRSI", "sec": "start", "date": "2026-12-03", "title": "أي برنامج تختار؟", "img": "img/r_DgfoUkCMRSI.jpg"},
+{"id": "DgdDSjOAorE", "sec": "start", "date": "2026-12-02", "title": "هلا فيكم في سوالف AI", "img": "img/r_DgdDSjOAorE.jpg"},
+{"id": "DgaFpAINVfM", "sec": "start", "date": "2026-12-01", "title": "تستخدمه وما تدري!", "img": "img/r_DgaFpAINVfM.jpg"}
+]
+}

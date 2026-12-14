@@ -1,0 +1,702 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta property="og:title" content="مكتبة سوالف AI">
+<meta property="og:description" content="كل اللي نشرحه في الريلات، مرتب: الشرح، والطلبات الجاهزة، والأدوات، وآخر الأخبار.">
+<meta property="og:image" content="https://fhdqtr.github.io/sawalifai/img/og.jpg">
+<meta property="og:url" content="https://fhdqtr.github.io/sawalifai/">
+<meta name="twitter:card" content="summary_large_image">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>مكتبة سوالف AI</title>
+<meta name="claude:search" content="مكتبة عربية لتعلّم الذكاء الاصطناعي، مقسمة أقسام: البداية، صناعة المحتوى والفيديو، الدراسة، الدوام، البزنس، والحياة اليومية. كل قسم فيه شرح متحرك خطوة بخطوة، وطلبات جاهزة للنسخ، وأدوات، وريلات الحساب، مع شريط آخر الأخبار يتحدث كل يوم. تصميم فاتح عاجي وعنابي بصور واقعية وشخصية روبوت صغيرة، مثل صفحة روابط البايو أو دليل تعليمي.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@700&family=Readex+Pro:wght@400;500;600;700&family=Changa:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#DCD2C3;--paper:#F3EEE5;--card:#F6F1E8;--ink:#2A0A14;--soft:#4E3540;--m:#6E1330;--m2:#86203F;--mlight:#EBDDD8;--line:#CDBFAE;--sand:#C9A877;--r:22px;--pad:8px}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:110px}
+body{margin:0;background:#DCD2C3 url(img/plaster.jpg) 0 0/900px;color:var(--ink);font:17px/1.8 "Readex Pro",Tahoma,sans-serif;overflow-x:clip}
+.sunlight{position:fixed;inset:-4%;z-index:50;pointer-events:none;background:url(img/sun.jpg) center/cover;mix-blend-mode:multiply;opacity:.6;animation:drift 16s ease-in-out infinite alternate}
+@keyframes drift{to{transform:translate(1.5%,1%) scale(1.03)}}
+h1,h2,h3{font-family:'Readex Pro',sans-serif;line-height:1.3;margin:0;font-weight:700}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
+.en{direction:ltr;unicode-bidi:isolate;display:inline-block}
+.wrap{max-width:1100px;margin-inline:auto;padding-inline:max(4vw,16px)}
+:focus-visible{outline:3px solid var(--sand);outline-offset:3px}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="sunlight" aria-hidden="true"></div>
+
+<style>
+.tick{position:sticky;top:0;z-index:40;background:#6E1330 url(img/plaster.jpg) 0 0/600px;background-blend-mode:multiply;color:#FBF3E8;display:flex;align-items:center;height:42px;overflow:hidden;text-decoration:none}
+.tick b{flex:none;display:flex;align-items:center;gap:8px;height:100%;padding-inline:14px;background:#4F0C22;font:700 15px/1 "Readex Pro",sans-serif;position:relative;z-index:2}
+.tick b i{width:8px;height:8px;border-radius:50%;background:#FFD3DE;animation:blink 1.4s infinite}
+@keyframes blink{50%{opacity:.25}}
+.tv{flex:1;overflow:hidden;direction:ltr;mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.tt{display:flex;width:max-content;animation:roll 46s linear infinite}
+.tick:hover .tt{animation-play-state:paused}
+@keyframes roll{from{transform:translateX(-50%)}to{transform:translateX(0)}}
+.tt span{direction:rtl;display:flex;align-items:center;gap:8px;padding-inline:22px;font-size:15px;font-weight:700;white-space:nowrap}
+.tt span em{font-style:normal;font-size:12.5px;background:rgba(251,243,232,.16);border-radius:999px;padding:1px 9px}
+.top{position:sticky;top:42px;z-index:35;background:color-mix(in srgb,#DCD2C3 88%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top .in{max-width:1100px;margin-inline:auto;display:flex;align-items:center;gap:10px;padding:8px max(4vw,16px);min-height:58px}
+.brand{display:flex;align-items:baseline;gap:6px;text-decoration:none;color:var(--m);font:700 28px/1 'Readex Pro',sans-serif}
+.brand img{height:38px;width:auto;display:block}
+.top .sp{flex:1}
+.ib{width:44px;height:44px;border-radius:14px;display:grid;place-items:center;background:var(--card);border:1px solid var(--line)}
+.ib svg{width:20px;height:20px}
+.back{display:none;align-items:center;gap:6px;font-weight:800;color:var(--m);text-decoration:none;min-height:44px;padding-inline:12px;border-radius:14px;background:var(--card);border:1px solid var(--line)}
+.back svg{width:18px;height:18px}
+body.inner .back{display:flex}
+</style>
+<a class="tick" href="#news" aria-label="آخر الأخبار"><b><i></i>آخر الأخبار</b><div class="tv"><div class="tt" id="tt"></div></div></a>
+<header class="top"><div class="in">
+ <a class="brand" href="#home" aria-label="سوالف AI، الرئيسية"><img src="img/logo.webp" alt="سوالف AI" width="900" height="459"></a>
+ <span class="sp"></span>
+ <a class="back" href="#home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>الأقسام</a>
+ <button class="ib" id="sbtn" aria-label="دوّر في المكتبة"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></button>
+</div></header>
+
+<style>
+.hs{position:relative;padding:38px 0 30px}
+.hs .kick{margin:0;font:700 clamp(26px,4vw,38px)/1 'Readex Pro',sans-serif;color:var(--ink)}
+.ht{font:700 clamp(64px,15vw,132px)/1 'Readex Pro',sans-serif;color:var(--m);margin:6px 0 4px}
+.ht img{width:clamp(230px,58vw,460px);height:auto;display:block;filter:drop-shadow(-10px 14px 10px rgba(60,25,20,.22))}
+.hsub{margin:0;max-width:22em;font-size:18px;color:var(--soft)}
+.mblock{position:relative;margin-top:44px;width:min(82%,860px);background:#6E1330 url(img/plaster.jpg) 0 0/700px;background-blend-mode:multiply;color:#F3EEE5;padding:38px max(4vw,22px) 32px;padding-inline-end:clamp(128px,26vw,240px);box-shadow:-28px 34px 50px -30px rgba(60,20,25,.55)}
+.mblock .q{margin:0;font:700 clamp(30px,5vw,52px)/1.35 'Readex Pro',sans-serif;max-width:12em}
+.mblock .q b{font-weight:700;color:#E9C9A0}
+.zr{margin:22px 0 12px;padding-top:18px;border-top:1px solid rgba(243,238,229,.28);font:700 24px/1 'Readex Pro',sans-serif;color:#E9C9A0}
+.soc{display:flex;flex-wrap:wrap;gap:12px 22px}
+.soc a{display:flex;align-items:center;gap:10px;text-decoration:none;color:#F3EEE5;min-height:52px}
+.soc .ic{width:50px;height:50px;flex:none;border-radius:50%;background:#F3EEE5;display:grid;place-items:center;transition:transform .25s}
+.soc a:hover .ic{transform:translateY(-3px) rotate(-6deg)}
+.soc svg{width:21px;height:21px}
+.soc .hn{display:grid;font:600 15.5px/1.35 'Readex Pro',sans-serif}
+.soc .hn .en{font-size:14px;font-weight:400;color:#E2D3C6}
+.htag{position:absolute;left:3%;top:-64px;width:clamp(112px,16vw,150px);transform-origin:50% 0;animation:swing 3.6s ease-in-out infinite alternate;text-decoration:none;z-index:3;filter:drop-shadow(-14px 18px 10px rgba(50,20,20,.32))}
+.htag img{width:100%;height:auto;display:block}
+.htag span{position:absolute;inset:50% 8% auto;text-align:center;color:var(--m);font:700 clamp(20px,2.4vw,26px)/1.2 'Readex Pro',sans-serif}
+.htag small{display:block;margin-top:6px;font:500 15px/1.3 'Readex Pro',sans-serif;color:var(--soft)}
+@keyframes swing{from{transform:rotate(-2.2deg)}to{transform:rotate(2.2deg)}}
+.rail{position:relative;padding-top:70px}
+.rail .wrap h2,.envs h2,.notes h2,.findp h2{font-size:clamp(34px,5vw,48px);color:var(--ink)}
+.rail .wrap p,.envs p.s,.notes p.s{margin:4px 0 0;font-size:18px;color:var(--soft)}
+.tags{position:relative;display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 max(4vw,16px) 30px;margin-top:26px;scrollbar-width:none}
+.tags::-webkit-scrollbar{display:none}
+.tags::before{content:"";position:absolute;inset:0 0 auto;height:3px;background:#EFE8DC;box-shadow:0 6px 6px -2px rgba(60,30,20,.25);min-width:100%;width:calc(6*164px + 8vw)}
+@media (min-width:1150px){.tags{justify-content:center}}
+.stag{--len:0px;flex:none;width:150px;height:calc(423px + var(--len));position:relative;scroll-snap-align:center;transform-origin:50% 0;animation:swing var(--t,3.4s) ease-in-out var(--d,0s) infinite alternate;text-decoration:none;color:var(--ink);filter:drop-shadow(-12px 16px 9px rgba(50,20,20,.28))}
+.stag::before{content:"";position:absolute;top:0;left:calc(50% - 1px);width:2px;height:calc(var(--len) + 4px);background:#F1EBE1;box-shadow:-2px 2px 2px rgba(60,30,20,.2)}
+.stag .tg{position:absolute;top:var(--len);left:0;width:100%;height:auto}
+.stag .tx{position:absolute;left:9%;right:9%;top:calc(var(--len) + 178px);text-align:center}
+.stag .tx b{display:block;font:700 23px/1.25 'Readex Pro',sans-serif;color:var(--m)}
+.stag .tx small{display:block;margin-top:6px;font-size:14.5px;color:var(--soft)}
+.stag .ob{position:absolute;left:50%;bottom:20px;width:120px;transform:translateX(-50%);filter:drop-shadow(-8px 10px 7px rgba(50,20,20,.35));transition:transform .5s cubic-bezier(.2,.9,.3,1.3)}
+.stag:hover .ob{transform:translateX(-50%) translateY(-6px) rotate(-3deg)}
+.stag.tug{animation:tug .45s ease-in-out}
+@keyframes tug{30%{transform:rotate(-9deg)}70%{transform:rotate(6deg)}}
+.envs{padding-top:70px}
+.eg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;align-items:center}
+@media (max-width:760px){.eg{grid-template-columns:minmax(0,1fr)}}
+.envl{position:relative;display:block;width:min(420px,88vw);margin-inline:auto;text-decoration:none;color:var(--ink);transition:transform .5s cubic-bezier(.2,.9,.3,1.3);filter:drop-shadow(-22px 30px 22px rgba(50,20,20,.3))}
+.envl:hover{transform:rotate(-2deg) translateY(-6px)}
+.envl>img{width:100%;height:auto;display:block}
+.envl .ct{position:absolute;left:35%;right:17%;top:33%;bottom:43%;display:grid;align-content:center;justify-items:center;text-align:center;gap:4px}
+.envl .ct small{font-size:14px;color:var(--m);font-weight:600}
+.envl .ct b{font:700 clamp(20px,2.6vw,25px)/1.3 'Readex Pro',sans-serif}
+.seal{position:absolute;left:58.8%;top:76%;width:74px;height:74px;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle at 38% 32%,#A1304F,#6E1330 60%,#4E0C22);box-shadow:inset 0 0 0 6px rgba(0,0,0,.12),inset 0 3px 6px rgba(255,255,255,.18),-6px 8px 10px rgba(40,10,15,.4);display:grid;place-items:center;animation:pulse2 2.4s infinite}
+.seal svg{width:24px;height:24px;margin-left:4px}
+@keyframes pulse2{50%{transform:translate(-50%,-50%) scale(1.06)}}
+.notes{padding-top:70px}
+.nh{display:flex;align-items:end;justify-content:space-between;gap:12px}
+.nh a{flex:none;display:flex;align-items:center;gap:6px;color:var(--m);font-weight:700;font-size:17px;text-decoration:none;border-bottom:2px solid var(--m);padding-bottom:2px;min-height:44px}
+.nh a svg{width:18px;height:18px}
+.nrow{display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;padding:34px max(4vw,16px) 40px;scrollbar-width:none}
+.nrow::-webkit-scrollbar{display:none}
+.nt{position:relative;flex:none;width:min(300px,80vw);scroll-snap-align:center;background:#F5F0E7;padding:28px 20px 18px;text-decoration:none;color:var(--ink);display:grid;gap:10px;align-content:start;box-shadow:0 1px 0 rgba(0,0,0,.05),-16px 22px 26px -18px rgba(60,25,20,.45);transform:rotate(-1.2deg);transition:transform .4s}
+.nt:nth-child(even){transform:rotate(1deg)}
+.nt:hover{transform:rotate(0) translateY(-4px)}
+.nt::before{content:"";position:absolute;top:-13px;left:50%;width:92px;height:26px;transform:translateX(-50%) rotate(-3deg);background:rgba(110,19,48,.72);background-image:linear-gradient(90deg,rgba(255,255,255,.08) 50%,transparent 0);background-size:6px 100%}
+.nt .st{justify-self:start;display:flex;align-items:center;gap:8px;font-size:14.5px;font-weight:600;color:var(--m)}
+.nt .st .lg{width:34px;height:34px;border-radius:50%;background:#EDE5D8;display:grid;place-items:center}
+.nt .st .lg svg{width:19px;height:19px}
+.nt b{font:700 22px/1.35 'Readex Pro',sans-serif}
+.nt p{margin:0;font-size:17px;line-height:1.7;color:var(--soft)}
+.nt .src{font-size:15px;color:var(--soft);border-top:1px solid #DDD2C2;padding-top:10px}
+.findp{padding:40px 0 70px}
+.fstrip{position:relative;background:#F5F0E7;padding:26px clamp(18px,3vw,30px);box-shadow:-16px 22px 26px -18px rgba(60,25,20,.4);transform:rotate(-.6deg);margin-top:16px}
+.fstrip input{width:100%;font:500 20px 'Readex Pro',sans-serif;color:var(--ink);background:transparent;border:0;border-bottom:2px solid var(--m);padding:10px 4px;min-height:54px}
+.fstrip input:focus{outline:none;border-bottom-width:3px}
+.fstrip input::placeholder{color:#8B7680}
+.res{display:grid;gap:8px;margin-top:14px}
+.ri{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px;align-items:center;padding:12px 4px;border-bottom:1px solid #DDD2C2;text-decoration:none;color:var(--ink)}
+.ri .k{font-size:14px;font-weight:700;color:#F3EEE5;background:var(--m);border-radius:999px;padding:3px 10px}
+.ri b{display:block;font-size:17px;line-height:1.4}
+.ri small{color:var(--soft);font-size:15px}
+.ri svg{width:18px;height:18px;color:var(--m)}
+.lg{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;flex:none;background:var(--paper);border:1px solid var(--line)}
+.lg svg{width:22px;height:22px}
+.foot{text-align:center;color:#E9DFD2;font-size:15px;padding:44px 16px 64px;background:#6E1330 url(img/plaster.jpg) 0 0/700px;background-blend-mode:multiply}
+.foot nav{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 16px;margin-bottom:12px}
+.foot nav a{text-decoration:none;font-weight:600;color:#F3EEE5;min-height:40px;display:inline-flex;align-items:center}
+</style>
+<main id="home" class="view">
+ <section class="hs">
+  <div class="wrap">
+   <p class="kick">مكتبة</p>
+   <h1 class="ht"><img src="img/logo.webp" alt="سوالف AI" width="900" height="459"></h1>
+   <p class="hsub">كل اللي نشرحه في الريلات، مرتب هني: الشرح، والطلبات الجاهزة، والأدوات.</p>
+  </div>
+  <div class="mblock">
+   <p class="q">تعلّم الذكاء الاصطناعي <b>صح</b>.</p>
+   <p class="zr">زورونا</p>
+   <div class="soc">
+    <a href="https://www.instagram.com/sawalifai.qa" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#6E1330" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="#6E1330" stroke="none"/></svg></span><span class="hn">انستقرام<span class="en">@sawalifai.qa</span></span></a>
+    <a href="https://www.tiktok.com/@sawalifai.qa" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24" fill="#6E1330"><path d="M16.6 3c.3 2.2 1.6 3.7 3.9 3.9v3a7 7 0 0 1-3.9-1.2v6.1a5.8 5.8 0 1 1-5.8-5.8c.3 0 .7 0 1 .1v3.1a2.8 2.8 0 1 0 1.9 2.6V3z"/></svg></span><span class="hn">تيك توك<span class="en">@sawalifai.qa</span></span></a>
+   </div>
+   <a class="htag" href="#rail"><img src="img/tag.webp" alt="" width="308" height="869"><span>ابدأ من هني<small>اختار قسمك</small></span></a>
+  </div>
+ </section>
+
+ <section class="rail" id="rail">
+  <div class="wrap"><h2>اختار قسمك</h2><p>كل قسم فيه شرح خطوة بخطوة، وطلبات تنسخها، وأدوات، وريلات.</p></div>
+  <div class="tags" id="secs"></div>
+ </section>
+
+ <section class="envs">
+  <div class="wrap eg">
+   <div><h2>آخر ريل</h2><p class="s">افتح الظرف، ويفتح لك الريل في انستقرام.</p></div>
+   <a class="envl" id="latest" target="_blank" rel="noopener"></a>
+  </div>
+ </section>
+
+ <section class="notes">
+  <div class="wrap nh"><div><h2>آخر الأخبار</h2><p class="s">أهم خبرين أو ثلاثة، وكل خبر معاه مصدره.</p></div><a href="#news">كل الأخبار<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg></a></div>
+  <div class="nrow" id="nrow"></div>
+ </section>
+
+ <section class="findp" id="find">
+  <div class="wrap">
+   <h2>تدوّر على شي؟</h2>
+   <div class="fstrip"><input id="q" type="search" placeholder="اكتب: سكربت، إيميل، مذاكرة..." aria-label="دوّر في المكتبة"><div class="res" id="res" aria-live="polite"></div></div>
+  </div>
+ </section>
+</main>
+
+
+<style>
+.paper{background:#F5F0E7;box-shadow:0 1px 0 rgba(0,0,0,.05),-16px 22px 26px -18px rgba(60,25,20,.42)}
+.tape::before{content:"";position:absolute;top:-12px;left:50%;width:84px;height:24px;transform:translateX(-50%) rotate(-3deg);background:rgba(110,19,48,.7);background-image:linear-gradient(90deg,rgba(255,255,255,.08) 50%,transparent 0);background-size:6px 100%}
+.sh2{position:relative;padding:34px 0 10px}
+.sh2 .kick{margin:0;font:700 clamp(24px,3.6vw,32px)/1 'Readex Pro',sans-serif;color:var(--ink)}
+.sh2 h1{font:700 clamp(50px,12vw,104px)/1.08 'Readex Pro',sans-serif;color:var(--m);margin:8px 0 10px}
+.intro{margin:0;max-width:28em;font-size:19px;color:var(--soft)}
+.intro span{opacity:0;display:inline-block;transform:translateY(8px);transition:opacity .45s,transform .45s}
+.intro.go span{opacity:1;transform:none}
+.sb{margin-top:40px;min-height:230px;display:flex;align-items:center}
+.sb .q{font-size:clamp(24px,3.6vw,36px)}
+.sb .q small{display:block;font:500 17px/1.7 'Readex Pro',sans-serif;color:#E9DFD2;margin-top:10px}
+.sobj{position:absolute;left:-12%;bottom:-38px;width:clamp(170px,32vw,320px);height:auto;filter:drop-shadow(-16px 22px 14px rgba(40,10,15,.42));animation:float 5s ease-in-out infinite alternate}
+@keyframes float{to{transform:translateY(-10px) rotate(-2deg)}}
+.tabs{position:sticky;top:100px;z-index:20;display:flex;gap:4px;margin:56px auto 0;padding:4px 10px;width:max-content;max-width:calc(100% - 24px);overflow-x:auto;scrollbar-width:none;background:#F5F0E7;box-shadow:-10px 14px 20px -14px rgba(60,25,20,.45)}
+.tabs::-webkit-scrollbar{display:none}
+.tabs button{flex:none;min-height:46px;padding:0 14px;font:600 16px 'Readex Pro',sans-serif;color:var(--soft);border-bottom:3px solid transparent}
+.tabs button.on{color:var(--m);border-bottom-color:var(--m)}
+.blk{padding-top:56px}
+.blk>h2{font-size:clamp(32px,4.6vw,44px);color:var(--ink);display:inline-block;position:relative;padding-bottom:6px}
+.blk>h2::after{content:"";position:absolute;right:0;bottom:0;width:56px;height:3px;background:var(--m)}
+.blk>p{margin:10px 0 24px;color:var(--soft);font-size:18px}
+.road{position:relative;padding-block:24px 10px}
+.road svg.ln{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}
+.stp{position:relative;z-index:1;width:84%;margin-block:46px;padding:30px 22px 22px;background:#F5F0E7;box-shadow:0 1px 0 rgba(0,0,0,.05),-16px 22px 26px -18px rgba(60,25,20,.42);transform:rotate(-1deg);opacity:.5;transition:opacity .6s}
+.stp:nth-child(even of .stp){margin-inline-start:auto;transform:rotate(1deg)}
+.stp.on{opacity:1}
+.stp .dot{position:absolute;top:-26px;inset-inline-start:20px;width:54px;height:54px;border-radius:50%;display:grid;place-items:center;font:700 22px/1 Changa,sans-serif;color:#9B8C7C;background:#E9E1D5;border:2px dashed #BDAE9C;transition:all .35s}
+.stp:nth-child(even of .stp) .dot{inset-inline-start:auto;inset-inline-end:20px}
+.stp.on .dot{color:#F3EEE5;border:0;background:radial-gradient(circle at 38% 32%,#A1304F,#6E1330 60%,#4E0C22);box-shadow:inset 0 0 0 5px rgba(0,0,0,.12),inset 0 3px 6px rgba(255,255,255,.18),-5px 7px 9px rgba(40,10,15,.4);animation:stamp .5s cubic-bezier(.2,.9,.3,1.4)}
+@keyframes stamp{0%{transform:scale(1.6);opacity:.4}100%{transform:none;opacity:1}}
+.stp h3{font-size:25px;margin:4px 0 6px;color:var(--ink)}
+.stp p{margin:0;color:var(--soft);font-size:17px}
+.demo{position:relative;background:#F5F0E7;box-shadow:0 1px 0 rgba(0,0,0,.05),-16px 22px 26px -18px rgba(60,25,20,.42);padding:clamp(20px,3vw,30px)}
+.pbox{border-bottom:2px solid var(--m);padding:10px 2px 14px;min-height:90px;font:500 19px/1.8 'Readex Pro',sans-serif;color:var(--ink)}
+.pbox .c{display:inline-block;width:2px;height:1.1em;background:var(--m);vertical-align:-3px;animation:blink 1s infinite}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+.chip{border:1.5px solid #C9BBA8;padding:0 14px;min-height:44px;font:600 15.5px 'Readex Pro',sans-serif;color:var(--soft);display:flex;align-items:center;gap:6px;transition:all .25s}
+.chip.on{background:var(--m);border-color:var(--m);color:#F3EEE5}
+.meter{display:grid;gap:6px}
+.meter .bar{height:10px;background:#E4DACB;overflow:hidden}
+.meter .bar i{display:block;height:100%;width:8%;background:var(--m);transition:width .7s cubic-bezier(.2,.9,.3,1.1)}
+.meter span{font-size:16px;color:var(--soft);display:flex;justify-content:space-between}
+.note{font-size:15px;color:var(--soft);margin:10px 0 0}
+.pr{display:grid;gap:30px}
+.pc{position:relative;background:#F5F0E7;box-shadow:0 1px 0 rgba(0,0,0,.05),-16px 22px 26px -18px rgba(60,25,20,.42);padding:24px 22px 22px;transform:rotate(-.6deg)}
+.pc:nth-child(even){transform:rotate(.6deg)}
+.pc::after{content:"";position:absolute;top:0;left:0;border-style:solid;border-width:34px 34px 0 0;border-color:#6E1330 transparent transparent transparent;opacity:.85}
+.pc b{display:block;font:700 24px/1.35 'Readex Pro',sans-serif;color:var(--m);margin-bottom:12px}
+.cl{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:end}
+.cl .tx{font:400 17px/1.85 'Readex Pro',sans-serif;color:var(--ink);white-space:pre-wrap;max-height:9.3em;overflow:hidden;position:relative;border-inline-start:3px solid #D9CCBA;padding-inline-start:14px}
+.cl .tx.ltr{direction:ltr;text-align:left;font:500 15px/1.6 ui-monospace,Menlo,Consolas,monospace;white-space:nowrap;overflow-x:auto;max-height:none;border:1.5px dashed #BDAE9C;background:#EFE8DC;padding:12px 14px}
+.cl.open .tx{max-height:none}
+.cl .tx.fade::after{content:"";position:absolute;inset:auto 0 0 0;height:3em;background:linear-gradient(rgba(245,240,231,0),#F5F0E7)}
+.cl.open .tx::after{display:none}
+.cp{position:relative;width:70px;height:70px;border-radius:50%;display:grid;place-items:center;align-content:center;gap:0;color:#F3EEE5;font:600 13px 'Readex Pro',sans-serif;background:radial-gradient(circle at 38% 32%,#A1304F,#6E1330 60%,#4E0C22);box-shadow:inset 0 0 0 5px rgba(0,0,0,.12),inset 0 3px 6px rgba(255,255,255,.18),-5px 7px 9px rgba(40,10,15,.4);transition:transform .2s}
+.cp:hover{transform:rotate(-8deg)}
+.cp svg{width:22px;height:22px}
+.cp .ck{display:none}
+.cp.ok{animation:stamp .45s cubic-bezier(.2,.9,.3,1.4)}
+.cp.ok .ci{display:none}.cp.ok .ck{display:block}
+.cp::after{content:"";position:absolute;inset:-6px;border-radius:50%;border:2px solid rgba(110,19,48,.5);opacity:0}
+.cp.ok::after{animation:ring .7s ease-out}
+@keyframes ring{from{opacity:1;transform:scale(.8)}to{opacity:0;transform:scale(1.6)}}
+.spark{position:absolute;width:7px;height:7px;border-radius:50%;pointer-events:none;animation:spk .7s ease-out forwards}
+@keyframes spk{to{transform:translate(var(--x),var(--y)) scale(.2);opacity:0}}
+.morebtn{margin-top:10px;color:var(--m);font:600 16px 'Readex Pro',sans-serif;min-height:40px;border-bottom:2px solid var(--m)}
+.tools{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:26px}
+.tl{position:relative;background:#F5F0E7;box-shadow:0 1px 0 rgba(0,0,0,.05),-16px 22px 26px -18px rgba(60,25,20,.42);padding:22px 20px 18px;display:grid;gap:10px;align-content:start;transform:rotate(-.8deg)}
+.tl:nth-child(even){transform:rotate(.8deg)}
+.tl .hd{display:flex;align-items:center;gap:12px}
+.tl .lg{width:54px;height:54px;border-radius:50%;background:#EBE3D6;border:2px solid #D2C4B1}
+.tl .lg svg{width:26px;height:26px}
+.tl .lg.mono{background:radial-gradient(circle at 38% 32%,#A1304F,#6E1330 60%,#4E0C22);color:#F3EEE5;font:700 22px/1 'Readex Pro',sans-serif;border:0}
+.tl b{font:700 24px/1.3 'Readex Pro',sans-serif;color:var(--ink)}
+.tl p{margin:0;color:var(--soft);font-size:17px}
+.tl a.go{justify-self:start;display:inline-flex;align-items:center;gap:6px;color:var(--m);font-weight:600;text-decoration:none;border-bottom:2px solid var(--m);min-height:40px}
+.tl a.go svg{width:16px;height:16px}
+.warn{display:grid;grid-template-columns:46px minmax(0,1fr);gap:14px;align-items:center;background:#6E1330 url(img/plaster.jpg) 0 0/600px;background-blend-mode:multiply;color:#F3EEE5;padding:18px 20px;margin-bottom:28px;box-shadow:-16px 22px 26px -18px rgba(60,25,20,.45)}
+.warn svg{width:46px;height:46px}
+.warn b{display:block;font:700 22px/1.3 'Readex Pro',sans-serif}.warn span{font-size:16.5px;color:#E9DFD2}
+.reels{display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;padding:26px 4px 30px;scrollbar-width:none}
+.reels::-webkit-scrollbar{display:none}
+.rl{position:relative;flex:none;width:min(180px,44vw);scroll-snap-align:start;background:#FBF8F2;padding:8px 8px 14px;text-decoration:none;color:var(--ink);display:grid;gap:8px;box-shadow:0 1px 0 rgba(0,0,0,.05),-14px 20px 22px -16px rgba(60,25,20,.45);transform:rotate(-1.5deg);transition:transform .35s}
+.rl:nth-child(even){transform:rotate(1.4deg)}
+.rl:hover{transform:rotate(0) translateY(-5px)}
+.rl::before{content:"";position:absolute;top:-11px;left:50%;width:64px;height:20px;transform:translateX(-50%) rotate(-4deg);background:rgba(110,19,48,.7);z-index:2}
+.rl .cv{position:relative;aspect-ratio:9/16;overflow:hidden;background:#E6DDCF}
+.rl .cv img{width:100%;height:100%;object-fit:cover;display:block}
+.rl .cv .pb{position:absolute;bottom:10px;left:10px;width:40px;height:40px;border-radius:50%;background:radial-gradient(circle at 38% 32%,#A1304F,#6E1330 60%,#4E0C22);display:grid;place-items:center}
+.rl .cv .pb svg{width:14px;height:14px;margin-left:2px}
+.rl b{font:700 18px/1.35 'Readex Pro',sans-serif;padding-inline:4px}
+.rl small{color:var(--soft);font-size:14.5px;padding-inline:4px}
+.empty{position:relative;background:#F5F0E7;padding:20px;color:var(--soft);font-size:17px;text-align:center;margin:0;box-shadow:-14px 20px 22px -16px rgba(60,25,20,.4)}
+.checks{display:grid;gap:0;background:#F5F0E7;padding:10px 20px;box-shadow:-16px 22px 26px -18px rgba(60,25,20,.42)}
+.check{display:grid;grid-template-columns:30px minmax(0,1fr);gap:14px;align-items:center;text-align:right;padding:14px 0;border-bottom:1px dashed #CDBFAE;font-size:17px;color:var(--ink);min-height:56px}
+.check:last-child{border-bottom:0}
+.check i{width:28px;height:28px;border:2px solid var(--m);display:grid;place-items:center}
+.check i svg{width:18px;height:18px;opacity:0}
+.check[aria-pressed=true] i{background:var(--m)}.check[aria-pressed=true] i svg{opacity:1}
+.check[aria-pressed=true] span{text-decoration:line-through;text-decoration-color:rgba(110,19,48,.5);color:var(--soft)}
+.fonts{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:22px}
+.fn{background:#F5F0E7;box-shadow:-14px 20px 22px -16px rgba(60,25,20,.4);padding:18px;display:grid;gap:8px}
+.fn .say{font-size:32px;line-height:1.45;color:var(--m)}
+.fn small{color:var(--soft);direction:ltr;text-align:right;font-size:15px}
+.fn .cp2{justify-self:start;display:inline-flex;align-items:center;gap:6px;color:var(--m);font:600 15.5px 'Readex Pro',sans-serif;min-height:42px;border-bottom:2px solid var(--m);position:relative}
+.fn .cp2 svg{width:18px;height:18px}
+.fn .cp2 .ck{display:none}.fn .cp2.ok .ci{display:none}.fn .cp2.ok .ck{display:block}
+.row2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:26px}
+@media (max-width:800px){.row2{grid-template-columns:minmax(0,1fr)}}
+.lbl{display:block;font:700 20px/1.3 'Readex Pro',sans-serif;color:var(--ink);margin:8px 0 8px}
+textarea.idea{width:100%;min-height:100px;resize:vertical;font:17px/1.75 'Readex Pro',sans-serif;color:var(--ink);background:transparent;border:0;border-bottom:2px solid var(--m);padding:8px 2px}
+textarea.idea:focus{outline:none;border-bottom-width:3px}
+.endnav{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:60px 0 50px}
+.endnav a{display:inline-flex;align-items:center;gap:8px;text-decoration:none;color:var(--m);font:700 22px 'Readex Pro',sans-serif;border-bottom:2px solid var(--m);min-height:44px}
+.endnav a svg{width:18px;height:18px}
+</style>
+<main id="sec" class="view" hidden>
+ <section class="sh2">
+  <div class="wrap"><p class="kick">قسم</p><h1 id="secTitle"></h1><p class="intro" id="secIntro"></p></div>
+  <div class="mblock sb"><p class="q" id="secCount"></p><img class="sobj" id="secObj" alt="" width="520" height="500"></div>
+ </section>
+ <nav class="tabs" id="tabs" aria-label="أجزاء القسم"></nav>
+ <div class="wrap" id="secBody"></div>
+</main>
+
+<style>
+.nv-top{padding-top:34px;padding-bottom:60px}
+.nv-top .kick{margin:0;font:700 clamp(24px,3.6vw,32px)/1 'Readex Pro',sans-serif}
+.nv-top h1{font:700 clamp(50px,12vw,100px)/1.08 'Readex Pro',sans-serif;color:var(--m);margin:8px 0 10px}
+.nv-top>p{color:var(--soft);margin:0;font-size:18px;max-width:32em}
+.flt{display:flex;flex-wrap:wrap;gap:8px;margin:26px 0 34px}
+.flt button{border:1.5px solid #C9BBA8;min-height:44px;padding:0 15px;font:600 15.5px 'Readex Pro',sans-serif;color:var(--soft)}
+.flt button[aria-pressed=true]{background:var(--m);border-color:var(--m);color:#F3EEE5}
+.nlist{display:grid;gap:40px;max-width:760px}
+.nl{position:relative;display:grid;grid-template-columns:54px minmax(0,1fr);gap:16px;background:#F5F0E7;padding:28px 22px 20px;box-shadow:0 1px 0 rgba(0,0,0,.05),-16px 22px 26px -18px rgba(60,25,20,.45);transform:rotate(-.7deg)}
+.nl:nth-child(even){transform:rotate(.6deg)}
+.nl .lg{width:54px;height:54px;border-radius:50%;background:#EBE3D6;border:2px solid #D2C4B1}
+.nl .lg svg{width:28px;height:28px}
+.nl h3{font:700 26px/1.4 'Readex Pro',sans-serif;margin:0 0 8px}
+.nl p{margin:0;color:var(--soft);font-size:17.5px}
+.nl .meta{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:12px;padding-top:10px;border-top:1px dashed #CDBFAE;font-size:15.5px;color:var(--soft)}
+.nl .meta a{color:var(--m);font-weight:600}
+.upd{font-size:15.5px;color:var(--soft);margin:30px 0 0}
+</style>
+<main id="news" class="view" hidden>
+ <div class="wrap nv-top">
+  <p class="kick">كل يوم الصبح</p>
+  <h1>آخر الأخبار</h1>
+  <p>نختار أهم خبرين أو ثلاثة عن الذكاء الاصطناعي، من مصادر موثوقة، وتنمسح بعد أسبوع.</p>
+  <div class="flt" id="flt"></div>
+  <div class="nlist" id="nlist"></div>
+  <p class="upd" id="upd"></p>
+ </div>
+</main>
+
+<style>
+.toast{visibility:hidden;position:fixed;z-index:70;left:50%;bottom:20px;transform:translate(-50%,160%) rotate(-1deg);display:flex;align-items:center;gap:12px;background:#F5F0E7;color:var(--m);padding:10px 20px 10px 12px;box-shadow:-16px 22px 30px -14px rgba(40,15,15,.55);transition:transform .45s cubic-bezier(.2,.9,.3,1.3);font:600 16.5px 'Readex Pro',sans-serif;max-width:92vw;white-space:nowrap}
+.toast.show{visibility:visible;transform:translate(-50%,0) rotate(-1deg)}
+.toast .mb{width:44px;height:44px;border-radius:50%;flex:none;display:grid;place-items:center;background:radial-gradient(circle at 38% 32%,#A1304F,#6E1330 60%,#4E0C22);box-shadow:inset 0 0 0 4px rgba(0,0,0,.12)}
+.toast .mb svg{width:22px;height:22px}
+.toast.show .mb{animation:stamp .5s cubic-bezier(.2,.9,.3,1.4)}
+</style>
+
+<div class="toast" id="toast" role="status" aria-live="polite"><span class="mb" id="tmb"></span><span id="tmsg">تم النسخ</span></div>
+<footer class="foot">
+ <nav id="fnav"></nav>
+ <img src="img/logo_light.webp" alt="سوالف AI" width="900" height="459" style="width:150px;height:auto;display:block;margin:6px auto 10px"><span class="en">@sawalifai.qa</span><br>المعلومات والأسعار تتغير، فتأكد دايماً من المصدر.
+</footer>
+
+<script type="application/json" id="seed">{"updated": "2026-12-14", "news": [{"id": "n-2026-12-11-gpt63", "date": "2026-12-11", "cat": "chatgpt", "title": "نموذج GPT-6.3 Astra وصل شات جي بي تي", "text": "أوبن إيه آي بدت تنزّل نموذجها الجديد في شات جي بي تي، وتقول إنه أحسن في البرمجة والتصميم والتحليل.", "source": "OpenAI، ملاحظات إصدار شات جي بي تي", "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"}, {"id": "n-2026-12-10-duet", "date": "2026-12-10", "cat": "claude", "title": "كلود دويت صار متاح بدون قائمة انتظار", "text": "وكيل الشغل من أنثروبيك طلع من مرحلة التجربة، وصار فيه تبويب للمهام، وتقدر تبدأ منه مشاريع كلود وجلسات كلود كود.", "source": "SiliconANGLE", "url": "https://siliconangle.com/2026/12/10/anthropics-claude-duet-ai-agent-for-work-leaves-research-preview-and-drops-its-waitlist/"}, {"id": "n-2026-12-08-nb3", "date": "2026-12-08", "cat": "images", "title": "قوقل نزّلت نانو بنانا ٣ للصور", "text": "تعدّل شي واحد في الصورة وتخلي الباقي مثل ما هو، وتطلع صور بخلفية شفافة. موجود في تطبيق جيميناي.", "source": "مدونة قوقل", "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"}], "reels": [{"id": "Dg5DuJ1IsD5", "sec": "content", "date": "2026-12-13", "title": "المهارات، الجزء الثاني: العملي", "img": "img/r_Dg5DuJ1IsD5.jpg"}, {"id": "Dg2dxh_I5up", "sec": "content", "date": "2026-12-12", "title": "مهارات كلود: شنو هي؟", "img": "img/r_Dg2dxh_I5up.jpg"}, {"id": "Dgzp4h7IF21", "sec": "work", "date": "2026-12-11", "title": "اربط إيميلك بالذكاء الاصطناعي", "img": "img/r_Dgzp4h7IF21.jpg"}, {"id": "DgvFGk0PYKP", "sec": "study", "date": "2026-12-09", "title": "يبا، ما فهمت الدرس!", "img": "img/r_DgvFGk0PYKP.jpg"}, {"id": "DgsVeaTgfeO", "sec": "start", "date": "2026-12-08", "title": "دليل كلود ٢: الأقسام", "img": "img/r_DgsVeaTgfeO.jpg"}, {"id": "Dgp0XUYgw2l", "sec": "start", "date": "2026-12-07", "title": "دليل كلود ١: البداية", "img": "img/r_Dgp0XUYgw2l.jpg"}, {"id": "DgnWVPbBysm", "sec": "life", "date": "2026-12-06", "title": "ليش تحس جوالك قديم؟", "img": "img/r_DgnWVPbBysm.jpg"}, {"id": "DgkxSuBB25g", "sec": "life", "date": "2026-12-05", "title": "٣ استخدامات، وبرنامج القطّية", "img": "img/r_DgkxSuBB25g.jpg"}, {"id": "DgiNEBag-C0", "sec": "start", "date": "2026-12-04", "title": "ليش يعطيك جواب عادي؟", "img": "img/r_DgiNEBag-C0.jpg"}, {"id": "DgfoUkCMRSI", "sec": "start", "date": "2026-12-03", "title": "أي برنامج تختار؟", "img": "img/r_DgfoUkCMRSI.jpg"}, {"id": "DgdDSjOAorE", "sec": "start", "date": "2026-12-02", "title": "هلا فيكم في سوالف AI", "img": "img/r_DgdDSjOAorE.jpg"}, {"id": "DgaFpAINVfM", "sec": "start", "date": "2026-12-01", "title": "تستخدمه وما تدري!", "img": "img/r_DgaFpAINVfM.jpg"}]}</script>
+<script>
+{
+const AR='٠١٢٣٤٥٦٧٨٩',ar=n=>String(n).replace(/\d/g,d=>AR[d]);
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safeUrl=u=>/^https:\/\//.test(u||'')?u:'';
+const arrow='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg>';
+const playI='<svg viewBox="0 0 24 24"><path d="M7 4l13 8-13 8z" fill="#8A1538"/></svg>';
+const copyI='<svg class="ci" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="8" y="8" width="12" height="12" rx="3"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><svg class="ck" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
+
+/* mascot */
+const MC='#8A1538',NV='#2A2230';
+const bot=(wave,face)=>`<svg viewBox="${face?'120 60 380 400':'40 40 600 690'}" aria-hidden="true">
+<path d="M292 192 C288 140 300 105 330 92" fill="none" stroke="${MC}" stroke-width="18" stroke-linecap="round"/><circle cx="345" cy="80" r="37" fill="${NV}"/>
+${face?'':`<rect x="212" y="560" width="76" height="120" rx="26" fill="${MC}"/><ellipse cx="240" cy="678" rx="52" ry="24" fill="${MC}"/><rect x="328" y="560" width="72" height="120" rx="26" fill="${MC}"/><ellipse cx="375" cy="678" rx="48" ry="24" fill="${MC}"/><path d="M150 548 L222 598 L132 636 Z" fill="${MC}" stroke="${MC}" stroke-width="10" stroke-linejoin="round"/><path d="M128 455 C95 470 66 505 58 535" fill="none" stroke="${MC}" stroke-width="52" stroke-linecap="round"/><path d="M462 452 C500 430 528 395 536 355" fill="none" stroke="${MC}" stroke-width="54" stroke-linecap="round"/>`}
+<path d="M292 180 C425 180 494 272 492 392 C490 482 474 552 432 596 Q414 612 388 612 L204 612 Q176 612 158 594 C114 550 94 480 94 392 C94 272 162 180 292 180 Z" fill="${MC}"/>
+<path d="M232 228 L360 228 Q452 228 452 318 L452 350 Q452 436 360 436 L232 436 Q140 436 140 350 L140 318 Q140 228 232 228 Z" fill="${NV}"/>
+<ellipse cx="235" cy="328" rx="22" ry="36" fill="#FBF3E8"/><ellipse cx="378" cy="328" rx="22" ry="36" fill="#FBF3E8"/>
+<path d="M279 374 Q308 396 337 374" fill="none" stroke="#FBF3E8" stroke-width="10" stroke-linecap="round"/>
+${wave?`<g stroke="${MC}" stroke-width="12" stroke-linecap="round"><path d="M508 236 L516 268"/><path d="M552 242 L540 276"/><path d="M594 270 L566 290"/></g>`:''}</svg>`;
+
+$('tmb').innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="#F3EEE5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
+
+/* logos */
+const LOGO={
+ claude:'<svg viewBox="0 0 24 24"><g fill="#D97757">'+Array.from({length:10},(_,i)=>`<rect x="11" y="2" width="2.2" height="9" rx="1.1" transform="rotate(${i*36} 12 12)"/>`).join('')+'</g></svg>',
+ chatgpt:'<svg viewBox="0 0 24 24" fill="none" stroke="#10A37F" stroke-width="1.8" stroke-linejoin="round"><path d="M12 3.2l7.6 4.4v8.8L12 20.8l-7.6-4.4V7.6z"/><path d="M12 3.2v8.8m0 0l7.6 4.4M12 12l-7.6 4.4"/></svg>',
+ gemini:'<svg viewBox="0 0 24 24"><defs><linearGradient id="gg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#4893FC"/><stop offset=".6" stop-color="#969DFF"/><stop offset="1" stop-color="#BD99FE"/></linearGradient></defs><path fill="url(#gg)" d="M12 2c.6 5.3 4.7 9.4 10 10-5.3.6-9.4 4.7-10 10-.6-5.3-4.7-9.4-10-10 5.3-.6 9.4-4.7 10-10z"/></svg>',
+ images:'<svg viewBox="0 0 24 24" fill="none" stroke="#8A1538" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="4"/><circle cx="9" cy="10" r="2"/><path d="M3 17l5-4 4 3 3-2 6 5"/></svg>',
+ video:'<svg viewBox="0 0 24 24" fill="none" stroke="#8A1538" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="13" height="14" rx="3"/><path d="M16 10l5-3v10l-5-3"/></svg>',
+ general:'<svg viewBox="0 0 24 24" fill="none" stroke="#8A1538" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.7 5.6 3.7 9s-1.2 6.4-3.7 9c-2.5-2.6-3.7-5.6-3.7-9s1.2-6.4 3.7-9z"/></svg>'
+};
+const CAT={claude:'كلود',chatgpt:'شات جي بي تي',gemini:'جيميناي',images:'الصور',video:'الفيديو',general:'عام'};
+const lg=k=>LOGO[k]||LOGO.general;
+
+/* sections content */
+const SEC={
+start:{t:'البداية مع الذكاء الاصطناعي',s:'البداية',img:'img/s_start.jpg',alt:'جوال على طاولة خشب فيه محادثة مع مساعد ذكاء اصطناعي وكوب كرك',
+ intro:'من وين تبدأ، وأي مساعد تختار، وشلون تكتب له طلب يطلع لك جواب يفيدك فعلاً.',
+ steps:[
+  ['اختار مساعد واحد وابدأ فيه','شات جي بي تي أو جيميناي أو كلود، كلهم فيهم نسخة مجانية. الفرق الحقيقي في طريقة كلامك وياه، مو في اسم البرنامج.'],
+  ['كلّمه مثل ما تكلّم واحد قدامك','الطلب اللي تكتبه اسمه برومت (Prompt). ما يحتاج لغة خاصة، يحتاج وضوح بس.'],
+  ['عطه التفاصيل','شنو تبي، ولمن، وبأي شكل، وكم الطول. كل ما زادت التفاصيل، طلع الجواب أقرب للي في بالك.'],
+  ['خلّه يسألك','إذا ما تدري شنو تكتب، قول له يسألك الأسئلة اللي يحتاجها قبل لا يبدأ.'],
+  ['تأكد من المعلومة','الذكاء الاصطناعي يغلط أحياناً. أي رقم أو معلومة مهمة، اطلب مصدرها وارجع له بنفسك.']],
+ demo:'prompt',
+ prompts:[
+  ['خلّه يسألك قبل لا يبدأ','قبل لا تبدأ، اسألني الأسئلة اللي تحتاجها عشان تفهم شنو أبي بالضبط. اسألني سؤال سؤال، ولا تبدأ إلا لما أقول لك يالله.'],
+  ['قالب الطلب الكامل','أبيك تساعدني في: [المهمة]\nالهدف: [ليش أبيها]\nلمن: [منو بيقراها أو يستخدمها]\nالشكل: [قائمة، جدول، رسالة...]\nالطول: [قصير، صفحة...]\nلا تخترع أي معلومة، وإذا مو متأكد من شي قول لي.'],
+  ['تأكد من المعلومات','تحت جوابك، حط جدول فيه كل معلومة أو رقم ذكرته، ومصدره، وهل أنت متأكد منه أو لا.']],
+ tools:[
+  ['claude','كلود','مساعد من أنثروبيك. قوي في الكتابة والتحليل والملفات، وفيه مشاريع تحفظ ملفاتك وتعليماتك.','https://claude.ai'],
+  ['chatgpt','شات جي بي تي','مساعد من أوبن إيه آي، الأشهر في العالم. فيه صور وصوت ووضع للمذاكرة.','https://chatgpt.com'],
+  ['gemini','جيميناي','مساعد من قوقل، مربوط بخدمات قوقل مثل جيميل والدرايف، وفيه نانو بنانا للصور.','https://gemini.google.com']]},
+content:{t:'صناعة المحتوى والفيديو',s:'المحتوى والفيديو',img:'img/s_content.jpg',alt:'زاوية تصوير في البيت فيها جوال على ترايبود ومايك ولابتوب عليه مونتاج',
+ intro:'شلون تسوي فيديو كامل بالذكاء الاصطناعي، من الفكرة لين النشر، بنفس الخطوات اللي نسويها في سوالف.',
+ steps:[
+  ['الفكرة','اكتبها بكلامك حتى لو ناقصة. بس لازم تعرف: لمن الفيديو، وشنو يستفيد اللي يشوفه، وشنو يسوي بعد ما يخلص.'],
+  ['السكربت','عط فكرتك لأي مساعد، يكتب السكربت ويحط تحته مصدر كل معلومة قبل لا تعتمده.'],
+  ['الصوت','السكربت يصير صوت طبيعي بأداة مثل إيليفن لابز. اسمع كل جملة، وإذا كلمة طلعت غلط عيد الجملة بروحها.'],
+  ['المهارات','ملفات تعلّم المساعد شلون يسوي موشن قرافيكس وفيديو. افحص أي مهارة قبل لا تثبتها.'],
+  ['الخطوط','اختار خط عربي من خطوط قوقل، وعطه اسمه للمساعد.'],
+  ['الصور والمقاطع','الصور والمقاطع الحقيقية تخلي الفيديو ملموس، مو بس رسم.'],
+  ['المراجعة قبل النشر','شوف الفيديو كامل وشيك: المعلومات، النطق، الإملاء، والتوقيت.']],
+ demo:'script',
+ prompts:[
+  ['افحص المهارة قبل التثبيت','افحص هذي المهارة أول قبل لا تثبتها: اقرا ملفاتها وقول لي إذا فيها أوامر تقرا ملفات حساسة، أو ترسل بيانات برا جهازي، أو تطلب مفاتيح. إذا كانت آمنة، ثبتها لي.'],
+  ['حوّل شغلك لمهارة','سوّينا الحين هالشغلة مع بعض. حوّل الطريقة اللي اشتغلنا فيها لمهارة، بخطوات واضحة، وثبّتها عشان أستخدمها كل مرة بدون ما أعيد الشرح.'],
+  ['طلب الخط','استخدم خط [اسم الخط] من خطوط قوقل (Google Fonts) لكل النصوص العربية في الفيديو، بسماكة ٧٠٠ للعناوين و٤٠٠ للنص العادي. لا تزيد المسافة بين الحروف العربية عشان ما تنكسر.']],
+ skills:[
+  ['Remotion','من فريق ريموشن الرسمي','يعلّم المساعد يسوي فيديو موشن بالكود: عناوين، رسوم بيانية، شرح، وإعلانات منتجات.','npx skills add remotion-dev/skills','https://github.com/remotion-dev/skills'],
+  ['HyperFrames','من هاي جن، مفتوحة المصدر','يحوّل صفحة ويب لفيديو: أنيميشن، كابشن، صوت، وانتقالات.','npx skills add heygen-com/hyperframes','https://github.com/heygen-com/hyperframes'],
+  ['tiktok-video-skills','من iart.ai، رخصة MIT','حزمة مخصصة لريلز تيك توك وانستقرام.','npx skills add iart-ai/tiktok-video-skills','https://github.com/iart-ai/motion-skills']],
+ fonts:[['Alexandria','ألكسندريا'],['Tajawal','تجوال'],['Changa','تشانقا'],['Cairo','القاهرة'],['Readex Pro','ريدكس'],['El Messiri','المسيري'],['Reem Kufi','ريم كوفي'],['Amiri','أميري']],
+ tools:[
+  ['','إيليفن لابز','يحوّل السكربت لصوت طبيعي، وفيه أصوات خليجية، وتقدر تنسخ صوتك.','https://elevenlabs.io','E'],
+  ['gemini','نانو بنانا','من قوقل داخل جيميناي. للصور والشخصيات، والتعديل على صورتك بالكلام.','https://gemini.google.com'],
+  ['','Kling','يسوي مقاطع متحركة من وصف أو صورة.','https://klingai.com','K'],
+  ['','هيقزفيلد','مكان واحد فيه أغلب موديلات الصور والفيديو، بدل ما تشترك في كل موقع بروحه.','https://higgsfield.ai','H']],
+ checks:['المعلومات والأرقام كلها من مصدر موثوق','نطق الصوت صحيح، وما فيه كلمة مدموجة','الكلام على الشاشة يطلع ويا الصوت بالضبط','الإملاء صح، وما في نص فوق نص','شعارات الشركات حقيقية، والصور مسموح تستخدمها','الفيديو ينفهم حتى بدون صوت']},
+study:{t:'الدراسة',s:'الدراسة',img:'img/s_study.jpg',alt:'مكتب طالب فيه كتاب مفتوح ودفتر ملاحظات وتابلت فيه محادثة مذاكرة',
+ intro:'خلّ الذكاء الاصطناعي يفهّمك الدرس ويختبرك، بدون ما يحل عنك.',
+ steps:[
+  ['شات جي بي تي: وضع المذاكرة','شغّل وضع المذاكرة (Study) وصوّر صفحة الدرس. يشرح لك ويسألك لين توصل للجواب بنفسك.'],
+  ['جيميناي: وضع التعلّم','وضع التعلّم (Guided Learning) يمشي معك خطوة خطوة، ويخليك تكتب الحل بنفسك.'],
+  ['جيميناي نوت بوك','ارفع صفحات الدرس، ويسوي لك بودكاست بالعربي وبطاقات مراجعة واختبار.'],
+  ['نبراس قطر','موقع لطلاب قطر: صوّر الصفحة وتصير درس تفاعلي.'],
+  ['ارجع لكتابك ومعلمك','الذكاء الاصطناعي يغلط أحياناً، فأي شي تشك فيه تأكد منه من كتابك أو معلمك.']],
+ prompts:[
+  ['اشرح لي بدون ما تحل عني','أنا طالب في الصف [الصف]. اشرح لي هالدرس خطوة خطوة بأمثلة بسيطة، ولا تعطيني الحل على طول. اسألني سؤال بعد كل خطوة وانتظر جوابي.'],
+  ['اختبرني','سوّ لي اختبار من ١٠ أسئلة على هالدرس، من السهل للصعب. اسألني سؤال سؤال، وبعد كل جواب قول لي صح أو غلط وليش.'],
+  ['بطاقات مراجعة','حوّل هالدرس لبطاقات مراجعة: سؤال في وجه، وجواب قصير في الوجه الثاني. ركّز على اللي يجي في الاختبار.'],
+  ['بسّطها لي','اشرح لي هالفكرة كأني عمري ١٢ سنة، بمثال من حياتي اليومية في قطر.']],
+ tools:[
+  ['chatgpt','شات جي بي تي','فيه وضع المذاكرة (Study) اللي يشرح ويسألك بدل ما يعطيك الجواب.','https://chatgpt.com'],
+  ['gemini','جيميناي','فيه وضع التعلّم (Guided Learning)، ونوت بوك للمراجعة من ملفاتك.','https://gemini.google.com'],
+  ['','نبراس قطر','موقع تعليمي لطلاب قطر، يحوّل صفحة الكتاب لدرس تفاعلي.','https://nibrasqatar.com','ن']]},
+work:{t:'الدوام',s:'الدوام',img:'img/s_work.jpg',alt:'مكتب عصري جنب الشباك فيه لابتوب عليه محادثة وجوال وقهوة عربية ودفتر عنابي',
+ intro:'الإيميلات والتقارير والمواعيد، خلّ المساعد يشيل عنك الشغل اللي يتكرر.',
+ steps:[
+  ['اربط إيميلك','جيميل يشتغل ويا شات جي بي تي وكلود وجيميناي وكوبايلوت، وهوتميل ويا كلود وكوبايلوت.'],
+  ['لخّص إيميلات اليوم','بدل ما تقرا كل شي، خله يعطيك المهم في سطرين، وشنو يحتاج رد منك.'],
+  ['طلّع المواعيد','يطلّع المواعيد والتسليمات من الإيميلات، ويحطها في تقويمك.'],
+  ['اكتب بالعربي، ويطلع إنجليزي','تكتب فكرتك بلهجتك، ويرتبها لك إيميل رسمي بالإنجليزي.'],
+  ['راجع قبل لا ترسل','ما يرسل شي إلا بموافقتك، فراجع الرد دايماً. وإيميل الشغل لا تربطه إلا إذا جهتك تسمح.']],
+ prompts:[
+  ['ملخص إيميلات اليوم','لخّص لي إيميلات اليوم في نقاط: منو أرسل، شنو يبي، وهل يحتاج رد مني. رتبها من الأهم للأقل.'],
+  ['جدول المواعيد','طلّع من إيميلات هالأسبوع كل موعد أو تسليم، وحطها في جدول: التاريخ، الموضوع، المطلوب مني.'],
+  ['إيميل رسمي بالإنجليزي','اكتب لي إيميل رسمي بالإنجليزي من هالفكرة: [فكرتك بالعربي]. خله مختصر ومهذب، وعطني نسختين: رسمية جداً، وأخف شوي.'],
+  ['محضر اجتماع','هذي ملاحظاتي من الاجتماع: [الملاحظات]. رتبها في محضر: الحضور، اللي اتفقنا عليه، المهام ومنو مسؤول عنها، والمواعيد.']],
+ tools:[
+  ['','جيميل','يشتغل ويا شات جي بي تي وكلود وجيميناي وكوبايلوت.','https://mail.google.com','G'],
+  ['','هوتميل وأوتلوك','يشتغل ويا كلود وكوبايلوت.','https://outlook.live.com','O'],
+  ['claude','كلود','تربط إيميلك وتقويمك ودرايف، ويستأذنك قبل أي شي يسويه عنك.','https://claude.ai']]},
+business:{t:'البزنس',s:'البزنس',img:'img/s_business.jpg',alt:'كاونتر مقهى صغير فيه جهاز دفع وأكواب وتابلت عليه لوحة مبيعات',
+ intro:'للي عنده مشروع أو محل: إعلانات، وردود عملاء، ومحتوى أسبوع كامل في وقت قصير.',
+ steps:[
+  ['عرّف مشروعك مرة وحدة','حط معلومات مشروعك في مشروع داخل المساعد: شنو تبيع، لمن، وأسلوبك. وبعدها كل محادثة فاهمة السالفة.'],
+  ['كابشن وإعلان','عطه المنتج والعرض، ويطلع لك أكثر من صيغة تختار منها.'],
+  ['ردود العملاء','عطه سؤال العميل، ويكتب لك رد مهذب وواضح بأسلوب محلك.'],
+  ['خطة محتوى الأسبوع','خطة بوستات أسبوع كامل: الفكرة، والنص، ووقت النشر.'],
+  ['الأرقام عليك','الأسعار والحسابات والعقود، راجعها بنفسك دايماً.']],
+ prompts:[
+  ['تعريف المشروع','هذي معلومات مشروعي: [اسم المشروع]، نبيع [المنتجات]، زباينا [منو]، وأسلوبنا [ودود، فخم...]. احفظها، وكل شي تكتبه لي بعدين يكون على أساسها.'],
+  ['كابشن إعلان','اكتب لي ٣ كابشنات انستقرام لـ[المنتج أو العرض]، بلهجة قطرية، كل واحد بأسلوب مختلف، وكل كابشن ينتهي بدعوة واضحة.'],
+  ['رد على عميل','عميل كتب لنا: [رسالة العميل]. اكتب رد مهذب وواضح، يحل مشكلته أو يشرح له، بدون وعود ما نقدر عليها.'],
+  ['خطة أسبوع','سوّ لي خطة محتوى أسبوع لمشروعي: ٥ بوستات، لكل واحد الفكرة والنص ونوع الصورة، ونوّع بينهم.']],
+ tools:[
+  ['claude','كلود: المشاريع','تحفظ فيه ملفات مشروعك وتعليماتك مرة وحدة.','https://claude.ai'],
+  ['chatgpt','شات جي بي تي','للأفكار والكابشنات والصور.','https://chatgpt.com']]},
+life:{t:'الحياة اليومية',s:'الحياة اليومية',img:'img/s_life.jpg',alt:'كاونتر مطبخ فيه مفاتيح سيارة وجوال عليه خطة سفر وجواز وأغراض وقهوة',
+ intro:'من ترتيب البيت لين السفر والقطّيات، أشياء بسيطة توفر عليك وقت وتفكير.',
+ steps:[
+  ['رتّب البيت بالصورة','صوّر الزاوية وقول له «ورّني ترتيبين بنفس الأثاث». تقارن وانت قاعد مكانك.'],
+  ['لخّص أي مقطع إنجليزي','عطه رابط المقطع أو نصه، ويلخّصه لك بالعربي.'],
+  ['خطط لرحلتك','عدد الأيام والميزانية وشنو تحب، ويطلع لك برنامج يوم بيوم.'],
+  ['القطّية والمصاريف','منو دفع وكم باقي، في جدول واضح بدل الحسبة في الراس.'],
+  ['قبل لا تشتري','اسأله يقارن لك، واسأل نفسك: أحتاجه، ولا أبي أبيّن؟']],
+ prompts:[
+  ['ترتيب الغرفة','هذي صورة الغرفة. ورّني ترتيبين مختلفين بنفس الأثاث اللي فيها، وقول لي ميزة كل ترتيب.'],
+  ['لخّص لي المقطع','لخّص لي هالمقطع بالعربي في ٥ نقاط، وقول لي أهم معلومة فيه. [الرابط أو النص]'],
+  ['برنامج رحلة','خطط لي رحلة [كم يوم] إلى [المدينة]، ميزانيتي [المبلغ]، وأحب [الأشياء]. عطني برنامج يوم بيوم، وخل كل يوم في منطقة وحدة.'],
+  ['حسبة القطّية','هذي مصاريف الطلعة: [منو دفع وكم]. احسب كل واحد كم عليه أو كم له، في جدول واضح.']],
+ tools:[
+  ['chatgpt','شات جي بي تي','تصوّر وتسأل، وتخطط لرحلتك.','https://chatgpt.com'],
+  ['gemini','جيميناي','مربوط بخرائط قوقل ويوتيوب، يفيد في السفر والمقاطع.','https://gemini.google.com']]}
+};
+const ORDER=['start','content','study','work','business','life'];
+
+let FEED=JSON.parse($('seed').textContent);
+const today=new Date();today.setHours(0,0,0,0);
+const dOf=s=>new Date(s+'T00:00:00');
+const fmt=s=>{try{return dOf(s).toLocaleDateString('ar-QA',{day:'numeric',month:'long'})}catch(e){return s}};
+const recentNews=()=>(FEED.news||[]).filter(n=>(today-dOf(n.date))/864e5<=7).sort((a,b)=>b.date.localeCompare(a.date));
+const reelsOf=k=>(FEED.reels||[]).filter(r=>r.sec===k).sort((a,b)=>b.date.localeCompare(a.date));
+const igUrl=id=>'https://www.instagram.com/p/'+encodeURIComponent(id)+'/';
+
+/* toast + copy */
+let tt;
+function toast(msg){$('tmsg').textContent=msg;const t=$('toast');t.classList.remove('show');void t.offsetWidth;t.classList.add('show');clearTimeout(tt);tt=setTimeout(()=>t.classList.remove('show'),2200)}
+function sparks(btn){const cs=['#8A1538','#D9B98A','#2F7D5B','#F3E1E6'];for(let i=0;i<10;i++){const s=document.createElement('i');s.className='spark';const a=Math.PI*2*i/10;s.style.cssText=`left:50%;top:50%;background:${cs[i%4]};--x:${Math.cos(a)*34}px;--y:${Math.sin(a)*34}px`;btn.appendChild(s);setTimeout(()=>s.remove(),750)}}
+function doCopy(btn,text){
+ const ok=()=>{btn.classList.add('ok');sparks(btn);const l=btn.querySelector('.lb');const o=l&&l.textContent;if(l)l.textContent='تم';toast('تم النسخ! الصقه في المساعد');setTimeout(()=>{btn.classList.remove('ok');if(l)l.textContent=o},1800)};
+ const fb=()=>{const t=document.createElement('textarea');t.value=text;t.style.cssText='position:fixed;opacity:0';document.body.appendChild(t);t.select();try{document.execCommand('copy');ok()}catch(e){toast('ما قدرت أنسخ، حدده وانسخه بيدك')}t.remove()};
+ try{navigator.clipboard.writeText(text).then(ok,fb)}catch(e){fb()}
+}
+const COPY=[];
+const cl=(text,ltr)=>{const i=COPY.push(text)-1;const long=!ltr&&text.length>170;return `<div class="cl"><div class="tx${ltr?' ltr':''}${long?' fade':''}">${esc(text)}</div><button class="cp" data-c="${i}" aria-label="انسخ الطلب">${copyI}<span class="lb">انسخ</span></button></div>${long?'<button class="morebtn" data-more>اعرض الطلب كامل</button>':''}`};
+document.addEventListener('click',e=>{
+ const b=e.target.closest('[data-c]');if(b){doCopy(b,COPY[+b.dataset.c]);return}
+ const m=e.target.closest('[data-more]');if(m){const c=m.previousElementSibling;c.classList.toggle('open');m.textContent=c.classList.contains('open')?'صغّره':'اعرض الطلب كامل'}
+});
+
+/* home */
+const TAG_T=[3.4,3.9,3.1,3.7,3.3,4.1],TAG_L=['0px','26px','10px','34px','6px','20px'];
+function renderHome(){
+ $('secs').innerHTML=ORDER.map((k,i)=>{const s=SEC[k];const n=reelsOf(k).length;return `<a class="stag" href="#${k}" data-k="${k}" style="--t:${TAG_T[i]}s;--d:-${i*.7}s;--len:${TAG_L[i]}"><img class="tg" src="img/tag.webp" alt="" width="308" height="869"><span class="tx"><b>${s.s}</b><small>${ar(s.prompts.length)} طلبات${n?' · '+ar(n)+' ريل':''}</small></span><img class="ob" src="img/o_${k}.webp" alt="" loading="lazy"></a>`}).join('');
+ const all=(FEED.reels||[]).slice().sort((a,b)=>b.date.localeCompare(a.date));const L=all[0];const la=$('latest');
+ if(L){la.href=igUrl(L.id);la.hidden=false;la.innerHTML=`<img src="img/env.webp" alt="ظرف عنابي فيه بطاقة الريل الجديد" width="760" height="954"><span class="ct"><small>ريل جديد · ${fmt(L.date)}</small><b>${esc(L.title)}</b></span><span class="seal" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 4l13 8-13 8z" fill="#F3EEE5"/></svg></span>`;la.setAttribute('aria-label','افتح آخر ريل: '+L.title)}else la.hidden=true;
+ const N=recentNews();
+ $('nrow').innerHTML=N.length?N.map(n=>`<a class="nt" href="#news"><span class="st"><span class="lg">${lg(n.cat)}</span>${CAT[n.cat]||'عام'} · ${fmt(n.date)}</span><b>${esc(n.title)}</b><p>${esc(n.text)}</p><span class="src">المصدر: ${esc(n.source)}</span></a>`).join(''):'<p class="empty">الأخبار تنزل كل يوم الصبح.</p>';
+ const T=N.length?N:[{title:'الأخبار تنزل كل يوم الصبح',cat:'general'}];
+ const one=T.map(n=>`<span><em>${CAT[n.cat]||'عام'}</em>${esc(n.title)}</span>`).join('');
+ $('tt').innerHTML=one+one+one+one;
+}
+$('secs').addEventListener('click',e=>{const a=e.target.closest('.stag');if(!a)return;e.preventDefault();a.classList.add('tug');setTimeout(()=>{location.hash=a.dataset.k},380)});
+
+/* search */
+function buildIndex(){
+ const I=[];
+ ORDER.forEach(k=>{const s=SEC[k];
+  s.prompts.forEach(p=>I.push({k,ty:'طلب',t:p[0],x:p[1]}));
+  s.tools.forEach(t=>I.push({k,ty:'أداة',t:t[1],x:t[2]}));
+  (s.skills||[]).forEach(t=>I.push({k,ty:'مهارة',t:t[0],x:t[2]}));
+  s.steps.forEach(t=>I.push({k,ty:'شرح',t:t[0],x:t[1]}));
+  reelsOf(k).forEach(r=>I.push({k,ty:'ريل',t:r.title,x:'',href:igUrl(r.id)}));
+ });
+ recentNews().forEach(n=>I.push({k:'news',ty:'خبر',t:n.title,x:n.text}));
+ return I;
+}
+const norm=s=>String(s).toLowerCase().replace(/[أإآ]/g,'ا').replace(/ة/g,'ه').replace(/ى/g,'ي');
+function search(){
+ const q=norm($('q').value.trim());const R=$('res');
+ if(!q){R.innerHTML='';return}
+ const L=buildIndex().filter(i=>norm(i.t+' '+i.x+' '+i.ty).includes(q)).slice(0,12);
+ R.innerHTML=L.length?L.map(i=>`<a class="ri" href="${i.href?esc(i.href):'#'+i.k}"${i.href?' target="_blank" rel="noopener"':''}><span class="k">${i.ty}</span><span><b>${esc(i.t)}</b><small>${i.k==='news'?'آخر الأخبار':SEC[i.k].s}</small></span>${arrow}</a>`).join(''):'<p class="empty">ما لقيت شي بهالكلمة. جرّب كلمة ثانية.</p>';
+}
+$('q').addEventListener('input',search);
+$('sbtn').addEventListener('click',()=>{if(location.hash&&location.hash!=='#home'){location.hash='home';setTimeout(()=>{$('find').scrollIntoView();$('q').focus()},80)}else{$('find').scrollIntoView();$('q').focus()}});
+
+/* section page */
+function stepsHTML(s){return `<div class="road" id="road"><svg class="ln" id="ln"><path id="lnBg" fill="none" stroke="#A8977F" stroke-width="2" stroke-linecap="round" stroke-dasharray="2 9"/><path id="lnFg" fill="none" stroke="#6E1330" stroke-width="3" stroke-linecap="round" stroke-dasharray="1 0" style="filter:drop-shadow(-3px 4px 2px rgba(60,25,20,.3))"/></svg>${s.steps.map((x,i)=>`<div class="stp"><span class="dot">${ar(i+1)}</span><h3>${esc(x[0])}</h3><p>${esc(x[1])}</p></div>`).join('')}</div>`}
+function toolHTML(t){return `<div class="tl"><div class="hd"><span class="lg${t[0]?'':' mono'}">${t[0]?lg(t[0]):esc(t[4]||t[1][0])}</span><b>${esc(t[1])}</b></div><p>${esc(t[2])}</p>${safeUrl(t[3])?`<a class="go" href="${t[3]}" target="_blank" rel="noopener">افتح الموقع${arrow}</a>`:''}</div>`}
+function reelHTML(r){return `<a class="rl" href="${igUrl(r.id)}" target="_blank" rel="noopener"><span class="cv"><img src="${esc(r.img)}" alt="غلاف الريل" loading="lazy"><span class="pb">${playI}</span></span><b>${esc(r.title)}</b><small>${fmt(r.date)}</small></a>`}
+const tick3='<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
+function renderSec(k){
+ const s=SEC[k];COPY.length=0;
+ $('secObj').src='img/o_'+k+'.webp';$('secTitle').textContent=s.t;document.title=s.t+' · مكتبة سوالف AI';
+ const it=$('secIntro');it.classList.remove('go');it.innerHTML=s.intro.split(' ').map((w,i)=>`<span style="transition-delay:${i*55}ms">${esc(w)}</span>`).join(' ');
+ requestAnimationFrame(()=>requestAnimationFrame(()=>it.classList.add('go')));
+ const R=reelsOf(k);
+ const parts=[['b-steps','الشروحات'],['b-prompts','الطلبات'],['b-tools','الأدوات'],['b-reels','الريلات']];
+ $('tabs').innerHTML=parts.map((p,i)=>`<button data-go="${p[0]}" class="${i?'':'on'}">${p[1]}</button>`).join('');
+ let h=`<section class="blk" id="b-steps"><h2><i></i>الشروحات خطوة بخطوة</h2><p>انزل مع الطريق، وكل محطة تنوّر لما توصلها.</p>${stepsHTML(s)}</section>`;
+ if(s.demo==='prompt')h+=`<section class="blk"><h2><i></i>جرّب بنفسك: الطلب القوي</h2><p>اضغط التفاصيل وشوف شلون يتغيّر الطلب.</p><div class="demo"><div class="pbox" id="pbox"></div><div class="chips" id="pchips"></div><div class="meter"><span><b>قوة الطلب</b><em id="pmv" style="font-style:normal">ضعيف</em></span><div class="bar"><i id="pbar"></i></div></div><p class="note">توضيح تعليمي، مو قياس حقيقي.</p><div id="pcopy" style="margin-top:12px"></div></div></section>`;
+ if(s.demo==='script')h+=`<section class="blk"><h2><i></i>مولّد طلب السكربت</h2><p>اكتب فكرتك واختار، ويطلع لك طلب كامل تنسخه.</p><div class="demo row2"><div><label class="lbl" for="idea">فكرتك</label><textarea class="idea" id="idea">فيديو للطلاب يعلمهم شلون يذاكرون بالذكاء الاصطناعي بدون غش.</textarea><span class="lbl">المدة</span><div class="chips" data-g="len"><button class="chip" data-v="٣٠ ثانية">٣٠ ثانية</button><button class="chip on" data-v="٤٥ ثانية">٤٥ ثانية</button><button class="chip" data-v="دقيقة">دقيقة</button></div><span class="lbl">الأسلوب</span><div class="chips" data-g="tone"><button class="chip on" data-v="تعليمي هادي">تعليمي</button><button class="chip" data-v="قصة قصيرة">قصة</button><button class="chip" data-v="حوار بين شخصين">حوار</button></div></div><div id="sout"></div></div></section>`;
+ h+=`<section class="blk" id="b-prompts"><h2><i></i>الطلبات الجاهزة</h2><p>انسخ الطلب، وغيّر اللي بين القوسين [ ] بمعلوماتك.</p><div class="pr">${s.prompts.map(p=>`<div class="pc"><b>${esc(p[0])}</b>${cl(p[1])}</div>`).join('')}</div></section>`;
+ h+=`<section class="blk" id="b-tools"><h2><i></i>الأدوات</h2><p>الأدوات اللي نستخدمها في هالقسم، وروابطها الرسمية.</p>`;
+ if(s.skills)h+=`<div class="warn"><svg viewBox="0 0 54 54"><path d="M27 6l18 7v12c0 12-8 20-18 23C17 45 9 37 9 25V13z" fill="#8A1538"/><path d="M27 18v12M27 36v1" stroke="#FBF3E8" stroke-width="4" stroke-linecap="round"/></svg><div><b>افحص المهارة قبل لا تثبتها</b><span>المهارة ملفات وأوامر تشتغل عندك، وأي أحد يقدر يرفع مهارة. استخدم طلب الفحص اللي فوق.</span></div></div><div class="pr" style="margin-bottom:14px">${s.skills.map(x=>`<div class="pc"><b><span class="en">${esc(x[0])}</span> · <small style="font-weight:500;color:var(--soft)">${esc(x[1])}</small></b><p style="margin:0 0 10px;color:var(--soft);font-size:15px">${esc(x[2])}</p>${cl(x[3],true)}<a class="morebtn" style="display:inline-flex;align-items:center;gap:6px;text-decoration:none" href="${safeUrl(x[4])}" target="_blank" rel="noopener">المصدر في قيت هب${arrow}</a></div>`).join('')}</div>`;
+ h+=`<div class="tools">${s.tools.map(toolHTML).join('')}</div>`;
+ if(s.fonts)h+=`<h3 style="margin:22px 0 10px;font-size:20px">الخطوط العربية</h3><div class="fonts">${s.fonts.map(f=>{const i=COPY.push(`استخدم خط ${f[0]} من خطوط قوقل (Google Fonts) لكل النصوص العربية في الفيديو، بسماكة ٧٠٠ للعناوين و٤٠٠ للنص العادي. لا تزيد المسافة بين الحروف العربية عشان ما تنكسر.`)-1;return `<div class="fn"><span class="say" style="font-family:'${f[0]}',"Readex Pro",sans-serif;font-weight:700">الفكرة صارت فيديو</span><small>${esc(f[0])} · ${esc(f[1])}</small><button class="cp2" data-c="${i}">${copyI}<span class="lb">انسخ طلب الخط</span></button></div>`}).join('')}</div>`;
+ if(s.checks)h+=`<h3 style="margin:22px 0 10px;font-size:20px">قائمة المراجعة قبل النشر</h3><div class="checks">${s.checks.map(c=>`<button class="check" aria-pressed="false"><i>${tick3}</i><span>${esc(c)}</span></button>`).join('')}</div>`;
+ h+=`</section><section class="blk" id="b-reels"><h2><i></i>الريلات</h2><p>اضغط الريل ويفتح لك في انستقرام.</p>${R.length?`<div class="reels">${R.map(reelHTML).join('')}</div>`:'<p class="empty">ريلات هالقسم في الطريق، أول ما تنزل تنضاف هني.</p>'}</section>`;
+ const i0=ORDER.indexOf(k),nx=ORDER[(i0+1)%ORDER.length];
+ h+=`<nav class="endnav"><a href="#home">${arrow.replace('M15 6l-6 6 6 6','M9 6l6 6-6 6')}كل الأقسام</a><a href="#${nx}">القسم الجاي: ${SEC[nx].s}${arrow}</a></nav>`;
+ $('secBody').innerHTML=h;
+ const rn=R.length,rt=rn===1?'وريل واحد':rn===2?'وريلين':'و'+ar(rn)+(rn<11?' ريلات':' ريل');
+ $('secCount').innerHTML=`${ar(s.steps.length)}&nbsp;خطوات،<br>${ar(s.prompts.length)}&nbsp;طلبات،<br>${ar(s.tools.length+(s.skills?s.skills.length:0))}&nbsp;أدوات${rn?'،<br>'+rt.replace(' ','&nbsp;'):''}.<small>انزل، وكل شي بالترتيب.</small>`;
+ if(s.fonts&&!document.getElementById('xf')){const l=document.createElement('link');l.id='xf';l.rel='stylesheet';l.href='https://fonts.googleapis.com/css2?family=Cairo:wght@700&family=Readex+Pro:wght@700&family=El+Messiri:wght@700&family=Reem+Kufi:wght@700&family=Amiri:wght@700&display=swap';document.head.appendChild(l)}
+ if(s.demo==='prompt')promptDemo();
+ if(s.demo==='script')scriptDemo();
+ setupRoad();
+ const tb=[...$('tabs').querySelectorAll('button')];const tio=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting)tb.forEach(b=>b.classList.toggle('on',b.dataset.go===en.target.id))}),{rootMargin:'-40% 0px -55% 0px'});tb.forEach(b=>{const el=$(b.dataset.go);if(el)tio.observe(el)});
+}
+document.addEventListener('click',e=>{
+ const g=e.target.closest('[data-go]');if(g){const el=$(g.dataset.go);if(el)el.scrollIntoView({behavior:'smooth'})}
+ const c=e.target.closest('.check');if(c)c.setAttribute('aria-pressed',c.getAttribute('aria-pressed')!=='true');
+});
+
+/* prompt demo */
+function promptDemo(){
+ const base='اكتب لي إيميل';
+ const D=[['لمن؟',' لمديري'],['الهدف؟',' أطلب إجازة يومين'],['الأسلوب؟',' بأسلوب رسمي ومهذب'],['الطول؟',' في ٥ أسطر'],['التأكد؟',' واسألني قبل لا تكتب إذا تحتاج معلومة']];
+ const on=new Set();const box=$('pbox'),ch=$('pchips');let typing;
+ ch.innerHTML=D.map((d,i)=>`<button class="chip" data-i="${i}">+ ${d[0]}</button>`).join('');
+ const lv=['ضعيف','مقبول','زين','قوي','قوي جداً','ممتاز'];
+ function show(){
+  const txt=base+D.filter((d,i)=>on.has(i)).map(d=>d[1]).join('،')+'.';
+  clearInterval(typing);let n=Math.max(0,(box.dataset.t||'').length);if(!txt.startsWith(box.dataset.t||''))n=0;
+  typing=setInterval(()=>{n++;box.innerHTML=esc(txt.slice(0,n))+'<span class="c"></span>';if(n>=txt.length)clearInterval(typing)},18);
+  box.dataset.t=txt;$('pbar').style.width=(10+on.size*18)+'%';$('pmv').textContent=lv[on.size];
+  $('pcopy').innerHTML=cl(txt);
+ }
+ ch.onclick=e=>{const b=e.target.closest('.chip');if(!b)return;const i=+b.dataset.i;on.has(i)?on.delete(i):on.add(i);b.classList.toggle('on',on.has(i));b.textContent=(on.has(i)?'✓ ':'+ ')+D[i][0];show()};
+ show();
+}
+/* script demo */
+function scriptDemo(){
+ const sel={len:'٤٥ ثانية',tone:'تعليمي هادي'};
+ document.querySelectorAll('[data-g]').forEach(g=>g.onclick=e=>{const c=e.target.closest('.chip');if(!c)return;g.querySelectorAll('.chip').forEach(x=>x.classList.toggle('on',x===c));sel[g.dataset.g]=c.dataset.v;b()});
+ const idea=$('idea');idea.oninput=b;
+ function b(){
+  const t=`انت كاتب سكربتات لريلز انستقرام وتيك توك.\n\nفكرتي: ${idea.value.trim()||'...'}\n\nاكتب لي سكربت صوتي مدته ${sel.len}، بأسلوب ${sel.tone}، باللهجة القطرية.\n١. ابدأ بجملة تشد الانتباه من أول ثانيتين.\n٢. جمل قصيرة، وكل جملة فكرة وحدة.\n٣. اكتب الأرقام بالحروف.\n٤. اختم بتحدي بسيط يجربه المشاهد الحين.\n\nتحت السكربت حط جدول فيه كل معلومة ذكرتها ومصدرها. لا تخترع أي معلومة.`;
+  $('sout').innerHTML='<span class="lbl">الطلب الجاهز</span>'+cl(t);
+ }
+ b();
+}
+
+/* road animation */
+let roadCleanup=null;
+function setupRoad(){
+ if(roadCleanup)roadCleanup();
+ const road=$('road');if(!road)return;
+ const bg=$('lnBg'),fg=$('lnFg');let L=0,pts=[];
+ const steps=[...road.querySelectorAll('.stp')];
+ function layout(){
+  const rb=road.getBoundingClientRect();
+  pts=steps.map(s=>{const d=s.querySelector('.dot').getBoundingClientRect();return [d.left+d.width/2-rb.left,d.top+d.height/2-rb.top]});
+  let d=`M${pts[0][0]} ${pts[0][1]}`;
+  for(let i=1;i<pts.length;i++){const [x0,y0]=pts[i-1],[x1,y1]=pts[i];const my=(y0+y1)/2;d+=` C${x0} ${my} ${x1} ${my} ${x1} ${y1}`}
+  bg.setAttribute('d',d);fg.setAttribute('d',d);L=fg.getTotalLength();fg.style.strokeDasharray=L+' '+L;upd();
+ }
+ function upd(){
+  if(!L)return;const r=road.getBoundingClientRect(),vh=innerHeight;
+  const p=Math.max(0,Math.min(1,(vh*.6-r.top-pts[0][1])/(pts[pts.length-1][1]-pts[0][1]||1)));
+  fg.style.strokeDashoffset=L*(1-p);
+  steps.forEach((s,i)=>s.classList.toggle('on',p>=i/(steps.length-1)-.02));
+ }
+ const ro=new ResizeObserver(layout);ro.observe(road);
+ addEventListener('scroll',upd,{passive:true});
+ roadCleanup=()=>{ro.disconnect();removeEventListener('scroll',upd)};
+ setTimeout(layout,60);
+}
+
+/* news view */
+let nf='all';
+function renderNews(){
+ const N=recentNews();const cats=['all',...new Set(N.map(n=>n.cat))];
+ $('flt').innerHTML=cats.map(c=>`<button aria-pressed="${c===nf}" data-f="${c}">${c==='all'?'الكل':(CAT[c]||'عام')}</button>`).join('');
+ const L=N.filter(n=>nf==='all'||n.cat===nf);
+ $('nlist').innerHTML=L.length?L.map(n=>`<article class="nl"><span class="lg">${lg(n.cat)}</span><div><h3>${esc(n.title)}</h3><p>${esc(n.text)}</p><div class="meta"><span>${CAT[n.cat]||'عام'} · ${fmt(n.date)}</span><span>المصدر: ${safeUrl(n.url)?`<a href="${esc(n.url)}" target="_blank" rel="noopener">${esc(n.source)}</a>`:esc(n.source)}</span></div></div></article>`).join(''):'<p class="empty">ما في أخبار هالأسبوع بعد. ترجع كل يوم الصبح.</p>';
+ $('upd').textContent=FEED.updated?'آخر تحديث: '+fmt(FEED.updated):'';
+}
+$('flt').addEventListener('click',e=>{const b=e.target.closest('[data-f]');if(!b)return;nf=b.dataset.f;renderNews()});
+
+/* footer */
+$('fnav').innerHTML=ORDER.map(k=>`<a href="#${k}">${SEC[k].s}</a>`).join('')+'<a href="#news">الأخبار</a>';
+
+/* router */
+function route(){
+ const h=location.hash.slice(1)||'home';
+ const isSec=!!SEC[h],isNews=h==='news';
+ $('home').hidden=isSec||isNews;$('sec').hidden=!isSec;$('news').hidden=!isNews;
+ document.body.classList.toggle('inner',isSec||isNews);
+ if(isSec)renderSec(h);else if(roadCleanup){roadCleanup();roadCleanup=null}
+ if(isNews)renderNews();
+ if(!isSec)document.title='مكتبة سوالف AI';
+ window.scrollTo(0,0);
+}
+addEventListener('hashchange',route);
+renderHome();route();
+
+/* load feed */
+fetch('data/feed.json',{cache:'no-store'}).then(r=>r.ok?r.json():Promise.reject()).then(d=>{if(d&&Array.isArray(d.news)){FEED=d;renderHome();const h=location.hash.slice(1);if(h==='news')renderNews();else if(SEC[h]){const y=scrollY;renderSec(h);window.scrollTo(0,y)}}}).catch(()=>{});
+}
+</script>
+</body>
+</html>
