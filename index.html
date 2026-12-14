@@ -698,5 +698,19 @@ renderHome();route();
 fetch('data/feed.json',{cache:'no-store'}).then(r=>r.ok?r.json():Promise.reject()).then(d=>{if(d&&Array.isArray(d.news)){FEED=d;renderHome();const h=location.hash.slice(1);if(h==='news')renderNews();else if(SEC[h]){const y=scrollY;renderSec(h);window.scrollTo(0,y)}}}).catch(()=>{});
 }
 </script>
+<script>window.goatcounter={no_onload:true};</script>
+<script data-goatcounter="https://sawalifai.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<script>
+(function(){
+ function gc(o){if(window.goatcounter&&window.goatcounter.count){window.goatcounter.count(o)}else{setTimeout(function(){gc(o)},400)}}
+ function pv(){var h=location.hash.slice(1)||'home';gc({path:'/'+h,title:document.title})}
+ pv();addEventListener('hashchange',pv);
+ document.addEventListener('click',function(e){
+  var h=location.hash.slice(1)||'home';
+  var b=e.target.closest('[data-c]');if(b){gc({path:'copy-'+h,title:'نسخ طلب من '+h,event:true});return}
+  var a=e.target.closest('a[href^="http"]');if(a){gc({path:'out-'+a.href.replace(/^https?:\/\/(www\.)?/,'').slice(0,70),title:'فتح رابط',event:true})}
+ },true);
+})();
+</script>
 </body>
 </html>
