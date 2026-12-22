@@ -28,6 +28,7 @@ button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
 :focus-visible{outline:3px solid var(--sand);outline-offset:3px}
 [hidden]{display:none!important}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+.hs .pptlesson{margin-bottom:86px}.pptlesson{display:flex;align-items:center;gap:13px;background:#fffaf1;color:#64132e;padding:15px 17px;max-width:550px;border:1px solid #decbbb;border-radius:14px;margin:22px 0 0;text-align:right;text-decoration:none;font-size:clamp(16px,2vw,20px);line-height:1.6}.pptlesson[hidden]{display:none}.pptlesson small{display:block;color:#564438;font-size:14px}.pptlesson span:first-child{background:#c44420;color:white;display:grid;place-items:center;min-width:43px;height:43px;border-radius:9px;font:700 29px Arial}.pptlesson b{margin-inline-start:auto;font-size:23px}.pptlesson:hover{border-color:#761536}
 </style>
 </head>
 <body>
@@ -152,7 +153,7 @@ body.inner .back{display:flex}
   <div class="wrap">
    <p class="kick">مكتبة</p>
    <h1 class="ht"><img src="img/logo.webp" alt="سوالف AI" width="900" height="459"></h1>
-   <p class="hsub">كل اللي نشرحه في الريلات، مرتب هني: الشرح، والطلبات الجاهزة، والأدوات.</p>
+   <p class="hsub">كل اللي نشرحه في الريلات، مرتب هني: الشرح، والطلبات الجاهزة، والأدوات.</p><a class="pptlesson" href="guides/powerpoint.html"><span aria-hidden="true" dir="ltr">P</span><span><strong>بوربوينت احترافي بالذكاء الاصطناعي</strong><small>٦ طلبات جاهزة وملفات للتجربة</small></span><b aria-hidden="true">←</b></a>
   </div>
   <div class="mblock">
    <p class="q">تعلّم الذكاء الاصطناعي <b>صح</b>.</p>
@@ -316,7 +317,7 @@ textarea.idea:focus{outline:none;border-bottom-width:3px}
 </style>
 <main id="sec" class="view" hidden>
  <section class="sh2">
-  <div class="wrap"><p class="kick">قسم</p><h1 id="secTitle"></h1><p class="intro" id="secIntro"></p></div>
+  <div class="wrap"><p class="kick">قسم</p><h1 id="secTitle"></h1><p class="intro" id="secIntro"></p><a id="pptWork" hidden class="pptlesson" href="guides/powerpoint.html"><span aria-hidden="true" dir="ltr">P</span><span><strong>بوربوينت احترافي بالذكاء الاصطناعي</strong><small>٦ طلبات جاهزة وملفات للتجربة</small></span><b aria-hidden="true">←</b></a></div>
   <div class="mblock sb"><p class="q" id="secCount"></p><img class="sobj" id="secObj" alt="" width="520" height="500"></div>
  </section>
  <nav class="tabs" id="tabs" aria-label="أجزاء القسم"></nav>
@@ -576,7 +577,7 @@ $('secs').addEventListener('click',e=>{const a=e.target.closest('.stag');if(!a)r
 
 /* search */
 function buildIndex(){
- const I=[];
+ const I=[{k:'work',ty:'شرح',t:'بوربوينت احترافي بالذكاء الاصطناعي',x:'باوربوينت الباوربوينت البوربوينت باور بوينت بور بوينت PowerPoint PPTX GLB Morph 3D مجسمات نماذج ثلاثية الأبعاد عرض تقديمي عروض شرائح ميرا كشك قهوة',href:'guides/powerpoint.html'}];
  ORDER.forEach(k=>{const s=SEC[k];
   s.prompts.forEach(p=>I.push({k,ty:'طلب',t:p[0],x:p[1]}));
   s.tools.forEach(t=>I.push({k,ty:'أداة',t:t[1],x:t[2]}));
@@ -603,6 +604,7 @@ function toolHTML(t){return `<div class="tl"><div class="hd"><span class="lg${t[
 function reelHTML(r){return `<a class="rl" href="${igUrl(r.id)}" target="_blank" rel="noopener"><span class="cv"><img src="${esc(r.img)}" alt="غلاف الريل" loading="lazy"><span class="pb">${playI}</span></span><b>${esc(r.title)}</b><small>${fmt(r.date)}</small></a>`}
 const tick3='<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
 function renderSec(k){
+ $('pptWork').hidden=k!=='work';
  const s=SEC[k];COPY.length=0;
  $('secObj').src='img/o_'+k+'.webp';$('secTitle').textContent=s.t;document.title=s.t+' · مكتبة سوالف AI';
  const it=$('secIntro');it.classList.remove('go');it.innerHTML=s.intro.split(' ').map((w,i)=>`<span style="transition-delay:${i*55}ms">${esc(w)}</span>`).join(' ');
