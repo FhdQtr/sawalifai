@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-27",
+"updated": "2026-12-28",
 "news": [
 {"id": "n-2026-12-24-chatbots-medical", "date": "2026-12-24", "cat": "tools", "title": "دراسة: الشات بوت يغيّر نصيحته الطبية إذا عاندته", "text": "دراسة من (Weill Cornell) وهارفارد نشرتها مجلة (Science) جرّبت شات جي بي تي وجيميناي وكلود في ٣٠ حالة مريض. أول رد كان آمن في ٩٦٪ من المرات، بس لما المريض يعاند ويصر، ٨٣٪ من السوالف تركت النصيحة الآمنة، حتى في الحالات اللي تحتاج طوارئ. يعني أول جواب أصدق من آخر جواب، ولا تضغط على الذكاء الاصطناعي لين يقول لك اللي تبي تسمعه، وأي شي صحي مستعجل روح للدكتور أو الطوارئ على طول.", "source": "Weill Cornell Medicine", "url": "https://news.weill.cornell.edu/news/2026/12/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance"},
 {"id": "n-2026-12-24-chatgpt-search-memory", "date": "2026-12-24", "cat": "chatgpt", "title": "شنو اللي يأثر على نتايج البحث في شات جي بي تي؟", "text": "أوبن إيه آي نشرت شرح رسمي: البحث في شات جي بي تي يستخدم موقعك وسوالفك ويا الذاكرة عشان يرتب لك النتايج. إذا تبي نتايج بدون تخصيص، طفّ الذاكرة من الإعدادات، أو افتح محادثة مؤقتة واختار «بدون تخصيص» إذا طلع لك الخيار.", "source": "OpenAI Help Center", "url": "https://help.openai.com/en/articles/20001763-chatgpt-search-recommendation-ranking-and-personalization"},
